@@ -29,7 +29,7 @@
     "@google-cloud/storage": "^7.15.1",
     "civkit": "^0.8.3-15926cb",
     "dayjs": "^1.11.13",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "reflect-metadata": "^0.2.2",
     "tsyringe": "^4.8.0"
   },
